@@ -1,0 +1,13 @@
+---
+title: "Project Video"
+output:
+  html_document:
+    theme: simplex
+    css: styles.css
+editor_options: 
+  chunk_output_type: console
+---
+
+<video controls width="100%" src="rodents_screencast.mp4" title="Rodent Sightings in New York City project video"></video>
+
+If the video does not play, you can [download the project video](rodents_screencast.mp4).

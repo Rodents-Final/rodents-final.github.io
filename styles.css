@@ -60,7 +60,10 @@
 
 @media (max-width: 991px) {
   .navbar .container::after {
-    display: none;
+    animation: none;
+    top: 10px;
+    margin-top: 0;
+    left: 90px;
   }
 }
 

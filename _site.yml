@@ -9,6 +9,8 @@ navbar:
       href: data.html
     - text: "Report"
       href: Report.html
+    - text: "Video"
+      href: Video.html
     - icon: fa-envelope fa-lg
       menu:
         - text: "Zaid Torres"
