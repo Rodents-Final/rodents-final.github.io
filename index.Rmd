@@ -23,6 +23,14 @@ knitr::opts_chunk$set(
 
 <img src = "rat_image.jpeg" alt = "A brown rat on a city sidewalk with a person walking in the background" style = "width:100%">
 
+# Intro to Website Video
+
+<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">
+  <iframe src="https://www.youtube.com/embed/yP27nvVShIA"
+          style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+          frameborder="0" allowfullscreen></iframe>
+</div>
+
 # History of Rodent Sightings
 
 Since the late 1700s, the New York City rodents have roomed around its five boroughs: Manhattan, Brooklyn, the Bronx, Queens, and Staten Island. The Norwegian rat, or more commonly known as the brown rat, originated in Asia, and the species spread towards countries in Africa, the Middle East, and Europe. When England and France were traveling to America between 1750 and 1770, their ships brought the brown rats with them. Since their migration, the rats have expanded its population in the NYC streets, subways, parks, and within neighborhoods - with some increasing in genetic diversity and proliferation against other rodent species. 
