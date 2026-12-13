@@ -12,3 +12,60 @@
 .navbar .dropdown:hover > .dropdown-menu {
   display: block;
 }
+
+.navbar-default {
+  background-color: #81839c;
+  border-color: #81839c;
+}
+
+.navbar-default .navbar-brand,
+.navbar-default .navbar-nav > li > a {
+  color: #000000;
+}
+
+.navbar-default .navbar-brand:hover,
+.navbar-default .navbar-nav > li > a:hover,
+.navbar-default .navbar-nav > .active > a,
+.navbar-default .navbar-nav > .open > a {
+  color: #000000;
+  background-color: #6f7189;
+}
+
+.navbar .container {
+  position: relative;
+}
+
+.navbar .container::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  margin-top: -15px;
+  left: 90px;
+  width: 136px;
+  height: 30px;
+  background: url("rats_navbar.gif") no-repeat;
+  background-size: contain;
+  image-rendering: pixelated;
+  pointer-events: none;
+  animation: rat-walk 16s linear infinite;
+}
+
+@keyframes rat-walk {
+  0%   { left: 90px; transform: scaleX(1); }
+  49%  { left: calc(100% - 610px); transform: scaleX(1); }
+  50%  { left: calc(100% - 610px); transform: scaleX(-1); }
+  99%  { left: 90px; transform: scaleX(-1); }
+  100% { left: 90px; transform: scaleX(1); }
+}
+
+@media (max-width: 991px) {
+  .navbar .container::after {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navbar .container::after {
+    animation: none;
+  }
+}
